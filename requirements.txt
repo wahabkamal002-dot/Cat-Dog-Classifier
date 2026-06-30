@@ -1,0 +1,8 @@
+fastapi==0.138.1
+uvicorn==0.49.0
+python-multipart==0.0.32
+torch==2.12.1
+torchvision
+pillow
+mlflow
+numpy
